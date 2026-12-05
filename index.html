@@ -54,11 +54,15 @@
 
           <!-- contact -->
           <address class="topnav__contact">
-            <a href="tel:+212611959007" class="contact-link">
+            <a href="tel:+212611959007" class="contact-link" target="_blank">
               <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
               <span>+212 611 95 90 07</span>
             </a>
-            <a href="mailto:info@sibionics.com" class="contact-link">
+            <a
+              href="mailto:info@sibionics.com"
+              class="contact-link"
+              target="_blank"
+            >
               <i class="fa-solid fa-envelope" aria-hidden="true"></i>
               <span>info@sibionics.com</span>
             </a>
@@ -68,8 +72,7 @@
       <!-- ? Main Nav -->
       <div class="mainNav">
         <div class="wrapper mainNav__wrapper">
-          
-          <!-- Logo -->
+          <!-- # Logo -->
           <div class="mainNav__logo">
             <a href="#home" aria-label="Sibionics GS1 Home">
               SIBI<span class="spanO">O</span>NICS
@@ -77,7 +80,7 @@
             </a>
           </div>
 
-          <!-- Navigation Links -->
+          <!-- # Navigation Links -->
           <nav
             class="mainNav__menu"
             id="mainNavMenu"
@@ -85,7 +88,7 @@
           >
             <ul class="mainNav__list">
               <li><a href="#home">Home</a></li>
-              <li><a href="#about">About</a></li>
+              <li><a href="#why-choose">About</a></li>
               <li><a href="#how-it-works">How It Works</a></li>
               <li><a href="#faq">FAQ</a></li>
               <li><a href="#blog">Blog</a></li>
@@ -93,7 +96,7 @@
             </ul>
           </nav>
 
-          <!-- Buy Button -->
+          <!-- # Buy Button -->
           <div class="mainNav__buyBtn">
             <a href="">
               <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
@@ -101,7 +104,7 @@
             </a>
           </div>
 
-          <!-- Mobile Menu Button -->
+          <!-- # Mobile Menu Button -->
           <div class="mainNav__hamburger">
             <button
               class="mainNav__toggle"
@@ -114,13 +117,186 @@
               <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
           </div>
-
         </div>
       </div>
     </header>
 
     <!-- ! Main -->
-    <main id="main"></main>
+    <main id="main">
+      <!-- ? HERO SECTION-->
+      <section class="hero" id="home">
+        <div class="wrapper hero__wrapper">
+          <div class="hero__content">
+            <div class="hero__intro">
+              <h1>SIBIONICS <span>GS1</span></h1>
+              <h2>Continuous Glucose Monitoring that fits your life.</h2>
+              <p>
+                The SIBIONICS GS1 CGM system delivers real-time glucose
+                readings, helping you make smarter decisions for better health
+                every day.
+              </p>
+              <div class="hero__buttons">
+                <a href="#" class="button button__primary">
+                  <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                  <span>Buy Now</span>
+                </a>
+                <a href="#" class="button button__secondary">
+                  <i class="fa-regular fa-circle-play" aria-hidden="true"></i>
+                  <span>Learn More</span>
+                </a>
+              </div>
+            </div>
+            <div class="hero__features">
+              <div class="hero__feature">
+                <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+                <p>Trusted by <span>100,000+</span> Users</p>
+              </div>
+              <div class="hero__feature">
+                <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                <p>Designed for Comfort & <span>Confidence</span></p>
+              </div>
+              <div class="hero__feature">
+                <i class="fa-solid fa-shield" aria-hidden="true"></i>
+                <p>Clinically Proven Accuracy</p>
+              </div>
+              <div class="hero__feature">
+                <i class="fa-solid fa-earth-americas" aria-hidden="true"></i>
+                <p>Available in <span>40+ Countries</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="hero__image">
+            <img
+              src="images/product/hero_product-removebg-preview.png"
+              alt="SIBIONICS GS1 continuous glucose monitoring sensor"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ? WHY-CHOOSE SECTION ... -->
+      <section class="why-choose" id="why-choose">
+        <div class="wrapper why-choose__wrapper">
+          <h2 class="title-section why-choose__title">
+            <span>WHY CHOOSE</span> SIBIONICS GS1?
+          </h2>
+          <div class="why-choose__benefits">
+            <!-- #1 -->
+            <article class="why-choose__benefit">
+              <img src="images/icons/targeted.png" alt="Real-time Monitoring" />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">Outstanding Accuracy</h3>
+                <p class="why-choose__description">
+                  Clinically proven MARD of 8.83% delivers reliable glucose
+                  readings you can trust.
+                </p>
+              </div>
+            </article>
+            <!-- #2 -->
+            <article class="why-choose__benefit">
+              <img src="images/icons/calendar.png" alt="Real-time Monitoring" />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">14-Day Wear</h3>
+                <p class="why-choose__description">
+                  Long-lasting sensor wear up to 14 days for fewer interruptions
+                  and more freedom.
+                </p>
+              </div>
+            </article>
+            <!-- #3 -->
+            <article class="why-choose__benefit">
+              <img src="images/icons/siren.png" alt="Real-time Monitoring" />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">Real_time Alerts</h3>
+                <p class="why-choose__description">
+                  Customizable high and low glucose alerts help you take action
+                  when it matters most.
+                </p>
+              </div>
+            </article>
+            <!-- #4 -->
+            <article class="why-choose__benefit">
+              <img
+                src="images/icons/bluetooth.png"
+                alt="Seamless Connectivity"
+              />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">Seamless Connectivity</h3>
+                <p class="why-choose__description">
+                  Real-time data sync via Bluetooth to the SIBIONICS app on IOS
+                  and Android.
+                </p>
+              </div>
+            </article>
+            <!-- #5 -->
+            <article class="why-choose__benefit">
+              <img src="images/icons/swimming.png" alt="Water Resistant" />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">Water Resistant</h3>
+                <p class="why-choose__description">
+                  IP28 rated - sweat, splash and rain resistant for daily peace
+                  of mind.
+                </p>
+              </div>
+            </article>
+            <!-- #6 -->
+            <article class="why-choose__benefit">
+              <img src="images/icons/booking.png" alt="Clinically Certified" />
+              <div class="why-choose__benefit-content">
+                <h3 class="why-choose__heading">Clinically Certified</h3>
+                <p class="why-choose__description">
+                  CE certified and manufactured in an ISO 13485 certified
+                  facility for uncompromised quality.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ? HOW-IT-WORKS SECTION -->
+      <section class="how-it-works" id="how-it-works">
+        <div class="wrapper how-it-works_wrapper">
+          <h2 class="title-section"><span>HOW IT</span> WORKS</h2>
+          <div class="how-it-works__main">
+            <video
+              src="images/SIBIONICS GS1 CGM - How to get started and set up the APP.mp4"
+              controls
+              playsinline
+              class="how-it-works__video"
+            ></video>
+            <div class="how-it-works__content">
+              <div class="how-it-works__description">
+                <h3>Simple. Smart. Seamless.</h3>
+                <p>
+                  The SIBIONICS GS1 sensor painlessly measures your glucose
+                  levels in the interstitial fluid and sends real-time data to
+                  your smartphone.
+                </p>
+              </div>
+              <div class="how-it-works__tutorials">
+                <a href="" class="how-it-works__tutorial" target="_blank">
+                  <i class="fa-solid fa-user-check"></i>
+                  <div class="how-it-works__tutorial-info">
+                    <h4>How to Use the Sensor</h4>
+                    <p>Step-by-step guide to using your GS1 sensor.</p>
+                  </div>
+                  <i class="fa-solid fa-angle-right"></i>
+                </a>
+                <a href="https://www.google.com" class="how-it-works__tutorial" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                  <div class="how-it-works__tutorial-info">
+                    <h4>How to Install Use the App</h4>
+                    <p>Set up the app and connect in minutes.</p>
+                  </div>
+                  <i class="fa-solid fa-angle-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- ! Footer -->
     <footer id="footer"></footer>
